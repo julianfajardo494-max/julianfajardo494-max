@@ -180,6 +180,7 @@ Mi valor diferencial radica en la convergencia entre la **Excelencia Operacional
 - **Google Project Management Certificate** — *Google / Coursera* *(En curso)*
 
 ### Formación Complementaria
+- **Data Engineering & SQL (DataCamp — 6 Certificados de Aprovechamiento)** (2025-2): *Entendiendo la ingeniería de datos*, *Conceptos de almacenamiento de datos*, *Introducción a SQL*, *SQL intermedio*, *Combinación de datos en SQL* e *Introducción a las bases de datos relacionales en SQL*
 - **Cálculo e Interpretación de Indicadores Financieros** — *SENA* (Sep 2025)
 - **Gestión de Operaciones** — *IESE Business School* (Jul 2025)
 - **Introducción a Lean Six Sigma** — *Tecnológico de Monterrey* (Abr 2025)
@@ -188,7 +189,6 @@ Mi valor diferencial radica en la convergencia entre la **Excelencia Operacional
 - **Excel Aplicado a los Negocios (Nivel Avanzado)** — *Universidad Austral* (Ago 2020)
 - **Auditoría Interna de Calidad – NTC ISO 9001** — *SENA* (Sep 2020)
 - **Indicadores de Gestión & Medición del Trabajo** — *SENA* (Jul 2020)
-- **Data Engineering & SQL (DataCamp — 6 Certificados de Aprovechamiento)**: *Entendiendo la ingeniería de datos*, *Conceptos de almacenamiento de datos*, *Introducción a SQL*, *SQL intermedio*, *Combinación de datos en SQL* e *Introducción a las bases de datos relacionales en SQL*
 
 ---
 
