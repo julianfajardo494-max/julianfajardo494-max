@@ -1,6 +1,6 @@
 # ¡Hola! Soy Julián Andrés Fajardo Salcedo 👋
 
-### 📊 Analytics & Operations Leader | Applied AI, Data Engineering & Digital Transformation (B2B, BPO & HealthTech)
+### 📊 Analytics & Operations Leader | Data Science, Applied AI, Data Engineering & Digital Transformation (B2B, BPO & HealthTech)
 
 **Magíster en Analítica e Inteligencia de Negocios (Universidad del Valle)** | **Ingeniero Industrial** | **Programa Especializado en Liderazgo Ejecutivo (Uniandes)** *(Google Project Management Certificate en curso)*
 
@@ -18,7 +18,7 @@
 
 ## 🚀 Perfil Profesional & Propuesta de Valor
 
-Estratega de analítica avanzada, ingeniería de datos y operaciones con más de una década de trayectoria liderando la **transformación digital, la automatización inteligente y la toma de decisiones basada en datos** en sectores de **Salud, BPO/Tecnología, Manufactura B2B y Financiero**.
+Estratega de analítica avanzada, ciencia e ingeniería de datos y operaciones con más de una década de trayectoria liderando la **transformación digital, la automatización inteligente y la toma de decisiones basada en datos** en sectores de **Manufactura B2B, BPO/Tecnología, Salud y Financiero**.
 
 Mi valor diferencial radica en la convergencia entre la **Excelencia Operacional / Ingeniería Industrial de Alto Nivel** (Lean Six Sigma Black Belt, VSM, BPMN/Bizagi, S&OP, ISO 9001/27001), la **Ciencia de Datos Avanzada** (Machine Learning, Deep Learning, Neuroimagen/HealthTech, PLN y Estadística) y una sólida arquitectura de **Ingeniería de Datos** (ETL/ELT, Bodegas de Datos, SQL Server) orientada al impacto financiero y clínico:
 
