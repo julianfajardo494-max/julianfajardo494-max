@@ -1,10 +1,13 @@
 # ¡Hola! Soy Julián Andrés Fajardo Salcedo 👋
 
-### 📊 Data Scientist & Analytics Leader | Operations, Machine Learning, Deep Learning (HealthTech & B2B) & Data Engineering
+### 📊 Data Scientist & Analytics Leader | Operations, Project Management, Machine Learning, Deep Learning (HealthTech & B2B) & Data Engineering
 
-**Magíster en Analítica e Inteligencia de Negocios (Universidad del Valle - Escuela de Ingeniería de Sistemas (EISC) e Ingeniería Industrial)** | **Ingeniero Industrial** *(En formación en Google Project Management Certificate)*
+**Magíster en Analítica e Inteligencia de Negocios (Universidad del Valle - Escuela de Ingeniería de Sistemas (EISC) e Ingeniería Industrial)** | **Ingeniero Industrial** | **Programa Especializado en Liderazgo Efectivo para el Siglo XXI (Uniandes)** *(En formación en Google Project Management Certificate)*
 
 *Especialista en Excelencia Operacional & Mejora Continua: Lean Manufacturing, Six Sigma Black Belt, VSM (Mapas de Flujo de Valor) y Arquitectura de Procesos (BPMN / Bizagi), Transformación Digital, IA Operacional, Machine Learning, Gobernanza de Datos, Desarrollo de Software Operativo (PHP/SQL), Normalización de Procesos y Habilitación (ISO 9001 / ISO 27001 / ICONTEC).*
+
+
+
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU_USUARIO_LINKEDIN)
 [![Planta Mepal Platform](https://img.shields.io/badge/Planta_Mepal-255784?style=for-the-badge&logo=googlechrome&logoColor=white)](https://planeacion.plantamepal.com)
