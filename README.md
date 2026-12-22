@@ -182,6 +182,7 @@ Mi valor diferencial radica en la convergencia entre la **Excelencia Operacional
 - **Power BI from Scratch: Dashboards, Data Modeling & Reports** — *Knowledge Accelerators* (Mar 2024)
 - **Gestión de Proyectos en Microsoft Excel** — *Coursera* (Sep 2023)
 - **Excel Aplicado a los Negocios (Nivel Avanzado)** — *Universidad Austral* (Ago 2020)
+- **Data Engineering & SQL (DataCamp — 6 Certificados de Aprovechamiento)**: *Entendiendo la ingeniería de datos*, *Conceptos de almacenamiento de datos*, *Introducción a SQL*, *SQL intermedio*, *Combinación de datos en SQL* e *Introducción a las bases de datos relacionales en SQL*
 
 ---
 
