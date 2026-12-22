@@ -84,7 +84,7 @@ Mi valor diferencial radica en la convergencia entre la **Excelencia Operacional
 
 ### 🏭 Carvajal Espacios S.A.S BIC (Mepal)
 
-`Feb 2022 – Presente` | **Líder de Planeación & Programación de Planta** | *Palmira - Cali, Colombia*
+`Feb 2022 – Presente` | **Líder de Planeación & Programación Operaciones** | *Palmira - Cali, Colombia*
 
 - 🌐 **Plataforma Web de Manufactura Inteligente (`planeacion.plantamepal.com`)**:
   - **Entregable**: Aplicación Web + Bodega de Datos en `SQL Server` + `PHP` para control maestro de producción, gestión de operarios y captura de tiempos en piso.
