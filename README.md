@@ -170,9 +170,21 @@ Mi valor diferencial radica en la convergencia entre la **Excelencia Operacional
 
 ---
 
+## 🎓 Educación Ejecutiva & Certificaciones
+
+- **Programa Especializado: Liderazgo Efectivo para el Siglo XXI** — *Universidad de los Andes* (Jul 2025)  
+  *(Estilos de Liderazgo, Autoliderazgo y Gestión de Emociones, Comunicación y Experimentación, y Proyecto Final)*
+- **Google Project Management Certificate** — *Google / Coursera* *(En curso)*
+
+### Formación Complementaria
+- **Gestión de Operaciones** — *IESE Business School* (Jul 2025)
+- **Introducción a Lean Six Sigma** — *Tecnológico de Monterrey* (Abr 2025)
+- **Power BI from Scratch: Dashboards, Data Modeling & Reports** — *Knowledge Accelerators* (Mar 2024)
+- **Gestión de Proyectos en Microsoft Excel** — *Coursera* (Sep 2023)
+- **Excel Aplicado a los Negocios (Nivel Avanzado)** — *Universidad Austral* (Ago 2020)
+
+---
+
 ## 📬 Contacto Profesional
 - **LinkedIn**: [linkedin.com/in/TU_USUARIO_LINKEDIN](https://linkedin.com/in/TU_USUARIO_LINKEDIN)
 - **Correo**: [andresfajardosalcedo@gmail.com](mailto:andresfajardosalcedo@gmail.com)
-
-
-Si el archivo que pegaste era el `README.md` de la raíz de tu **perfil** de GitHub (`julianfajardo494-max/julianfajardo494-max`) y querías enlazarlo a la carpeta real de la tesis en `Maestria-Analitica-BI`, solo cambia la URL de los badges de `Code` a `[https://github.com/julianfajardo494-max/Maestria-Analitica-BI/tree/main/08-Trabaja-Integrador](https://github.com/julianfajardo494-max/Maestria-Analitica-BI/tree/main/08-Trabaja-Integrador)` (o al nombre exacto de la carpeta).
